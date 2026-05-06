@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-GOLA051022HDFNPRA6
+GOLA051022HDFNPRA6
